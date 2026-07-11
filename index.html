@@ -3,225 +3,577 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohanvamsi Yedla</title>
+    <title>Mohanvamsi Yedla | Personal Portfolio</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Personal portfolio of Mohanvamsi Yedla, B.Tech CS (AIML) student at GITAM. Showcasing software engineering projects, AI/ML models, and technical expertise.">
+    <meta name="keywords" content="Mohanvamsi Yedla, Portfolio, AIML, AI Developer, Full Stack Developer, Software Engineer, GITAM, React, Python">
+    <meta name="author" content="Mohanvamsi Yedla">
+    
+    <!-- CSS and Fonts -->
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <div class="header-content">
-            <h1 class="logo">MV</h1>
-            <nav>
-                <a href="#projects">Projects</a>
-                <a href="#experience">Experience</a>
-                <a href="#skills">Skills</a>
-                <a href="#education">Education</a>
-                <a href="#certifications">Certifications</a>
+    <!-- Background Blur Orbs -->
+    <div class="blob-c">
+        <div class="shape-blob blob-1"></div>
+        <div class="shape-blob blob-2"></div>
+        <div class="shape-blob blob-3"></div>
+    </div>
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="nav-header">
+        <div class="nav-inner">
+            <a href="#" class="logo">MV<span class="dot">.</span></a>
+            <button class="mobile-toggle" aria-label="Toggle Navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="nav-links">
+                <a href="#projects" class="nav-item">Projects</a>
+                <a href="#experience" class="nav-item">Experience</a>
+                <a href="#skills" class="nav-item">Skills</a>
+                <a href="#education" class="nav-item">Education</a>
+                <a href="#certifications" class="nav-item">Certifications</a>
+                <a href="#contact" class="btn-nav">Contact Me</a>
             </nav>
         </div>
     </header>
 
-    <main>
+    <main class="main-container">
         <!-- HERO SECTION -->
-        <section class="hero">
+        <section class="hero-section">
             <div class="hero-content">
-                <p class="hero-subtitle">Hello, I'm</p>
-                <h2 class="hero-title">Mohanvamsi Yedla</h2>
-                <p class="hero-contact">
-                    <a href="tel:+919985865152">+91 9985865152</a> | 
-                    <a href="mailto:mohanvamsi885@gmail.com">mohanvamsi885@gmail.com</a> | 
-                    <a href="#" target="_blank">LinkedIn</a> | 
-                    <a href="#" target="_blank">GitHub</a> | 
-                    <a href="#" target="_blank">Portfolio</a> | 
-                    <a href="#" target="_blank">LeetCode</a>
+                <span class="hero-subtitle animate-on-scroll">Welcome to my space</span>
+                <h1 class="hero-title animate-on-scroll">
+                    Hello, I'm <br>
+                    <span class="highlight-text">Mohanvamsi Yedla</span>
+                </h1>
+                
+                <h2 class="hero-typing animate-on-scroll">
+                    I build <span class="typing-text" data-words='["intelligent systems.", "modern web applications.", "deep learning models.", "scalable solutions."]'></span><span class="cursor">|</span>
+                </h2>
+
+                <p class="hero-desc animate-on-scroll">
+                    B.Tech CS (AIML) student at GITAM focused on Machine Learning, Computer Vision, and full-stack web development. Eager to solve complex challenges and build high-performance, beautiful products.
                 </p>
-                <p class="hero-desc">B.Tech CS (AIML) student focused on building intelligent systems and modern web applications.</p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">View Projects</a>
-                    <a href="MohanvamsiResume.pdf" class="btn btn-secondary" download>Download Resume</a>
+
+                <!-- Social Icons / Contact Grid -->
+                <div class="hero-socials animate-on-scroll">
+                    <a href="mailto:mohanvamsi885@gmail.com" class="social-badge" title="Email Mohanvamsi">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        <span>mohanvamsi885@gmail.com</span>
+                    </a>
+                    <a href="tel:+919985865152" class="social-badge" title="Call Mohanvamsi">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <span>+91 9985865152</span>
+                    </a>
+                    <div class="social-links-row">
+                        <a href="https://github.com/mv1223" target="_blank" class="social-icon-btn" aria-label="GitHub Profile">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                        <a href="https://linkedin.com/in/mohanvamsi-yedla" target="_blank" class="social-icon-btn" aria-label="LinkedIn Profile">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                        <a href="https://leetcode.com/mv1223" target="_blank" class="social-icon-btn" aria-label="LeetCode Profile">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-actions animate-on-scroll">
+                    <a href="#projects" class="btn btn-glow">View My Work</a>
+                    <a href="MohanvamsiResume.pdf" class="btn btn-outline" download>
+                        <span>Download Resume</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-small"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                    </a>
                 </div>
             </div>
         </section>
 
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="section-container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-subtitle">Portfolio Showpieces</span>
+                <h2 class="section-title">Selected Projects</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <!-- Project Filter Controls -->
+            <div class="project-filters animate-on-scroll">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Dev</button>
+                <button class="filter-btn" data-filter="ai">AI / ML</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid animate-on-scroll">
+                <!-- Project 1 (Web) -->
+                <div class="project-card" data-category="web">
+                    <div class="project-card-glow"></div>
+                    <div class="project-content">
+                        <span class="project-cat-tag">Web Application</span>
+                        <h3>AI Interview Prep Platform</h3>
+                        <p>An intelligent platform designed to help candidates prepare for technical interviews with real-time AI-generated questions and personalized evaluations.</p>
+                        
+                        <div class="tech-stack">
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Gemini API</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <a href="https://github.com/mv1223" target="_blank" class="p-link">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-small"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                Code Base
+                            </a>
+                            <a href="#" class="p-link demo">
+                                Live Demo
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-small"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 (Web) -->
+                <div class="project-card" data-category="web">
+                    <div class="project-card-glow"></div>
+                    <div class="project-content">
+                        <span class="project-cat-tag">Web Application</span>
+                        <h3>PlanMyYatra (Travel Recommender)</h3>
+                        <p>A responsive travel recommendation system offering personalized itinerary planning based on user preferences and intelligent category filtering.</p>
+                        
+                        <div class="tech-stack">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <a href="https://github.com/mv1223/travel-recommender" target="_blank" class="p-link">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-small"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                Code Base
+                            </a>
+                            <a href="https://mv1223.github.io/travel-recommender/" target="_blank" class="p-link demo">
+                                Live Demo
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-small"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 (Web) -->
+                <div class="project-card" data-category="web">
+                    <div class="project-card-glow"></div>
+                    <div class="project-content">
+                        <span class="project-cat-tag">Web Application</span>
+                        <h3>Job Portal</h3>
+                        <p>A full-featured recruitment portal featuring job listing, modern search/filtering, applicant profile building, and custom recruiter dashboards.</p>
+                        
+                        <div class="tech-stack">
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">REST APIs</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">Vercel</span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <a href="https://github.com/mv1223" target="_blank" class="p-link">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-small"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                Code Base
+                            </a>
+                            <a href="#" class="p-link demo">
+                                Live Demo
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-small"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 (AI) -->
+                <div class="project-card" data-category="ai">
+                    <div class="project-card-glow"></div>
+                    <div class="project-content">
+                        <span class="project-cat-tag">NLP / Deep Learning</span>
+                        <h3>Text Classification Model</h3>
+                        <p>An automated Natural Language Processing model utilizing deep neural networks to catalog textual data into distinct subject areas.</p>
+                        
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">Keras</span>
+                            <span class="tech-tag">NLTK</span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <a href="https://github.com/mv1223" target="_blank" class="p-link">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-small"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                Code Base
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 (AI) -->
+                <div class="project-card" data-category="ai">
+                    <div class="project-card-glow"></div>
+                    <div class="project-content">
+                        <span class="project-cat-tag">Computer Vision</span>
+                        <h3>Object Detection System</h3>
+                        <p>A real-time computer vision system built to locate, track, and classify objects instantly in dynamic video streams and static images.</p>
+                        
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">OpenCV</span>
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">YOLO</span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <a href="https://github.com/mv1223" target="_blank" class="p-link">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-small"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                Code Base
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 (AI) -->
+                <div class="project-card" data-category="ai">
+                    <div class="project-card-glow"></div>
+                    <div class="project-content">
+                        <span class="project-cat-tag">Computer Vision / CNN</span>
+                        <h3>Landmark Detection System</h3>
+                        <p>A deep convolutional neural network designed to identify and recognize regional and global geographical monuments and landmarks.</p>
+                        
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">PyTorch</span>
+                            <span class="tech-tag">CNN</span>
+                            <span class="tech-tag">Matplotlib</span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <a href="https://github.com/mv1223" target="_blank" class="p-link">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-small"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                Code Base
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience" class="section-container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-subtitle">My professional journey</span>
+                <h2 class="section-title">Work Experience</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <!-- Timeline Structure -->
+            <div class="timeline animate-on-scroll">
+                
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-small"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                    </div>
+                    <div class="timeline-date">July 2026</div>
+                    <div class="timeline-content">
+                        <span class="timeline-badge">Skyscanner / Forage</span>
+                        <h3>Skyscanner Front-End Software Engineering</h3>
+                        <p class="timeline-role">Virtual Experience Participant</p>
+                        <ul class="timeline-tasks">
+                            <li>Completed a job simulation where I built a web application using React as a front-end engineer at Skyscanner.</li>
+                            <li>Developed a page for picking a travel date using Skyscanner’s open-source Backpack React library.</li>
+                            <li>Customised my application and ran automated tests to ensure it rendered properly.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-small"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                    </div>
+                    <div class="timeline-date">Jul 2025 – Sep 2025</div>
+                    <div class="timeline-content">
+                        <span class="timeline-badge">1stop.ai</span>
+                        <h3>Artificial Intelligence Intern</h3>
+                        <p class="timeline-role">AI / ML Engineering Intern</p>
+                        <ul class="timeline-tasks">
+                            <li>Successfully completed a comprehensive internship program in Artificial Intelligence.</li>
+                            <li>Worked on real-world AI applications including natural language processing (NLP) and computer vision.</li>
+                            <li>Developed deep learning models using TensorFlow and improved practical machine learning workflows.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
         <!-- SKILLS SECTION -->
-        <section id="skills" class="section">
-            <h2 class="section-title">Technical Skills</h2>
-            
-            <div class="skills-categories">
-                <div class="skill-category">
-                    <h3>Languages</h3>
-                    <div class="skills-list">
-                        <span class="skill-tag">HTML5</span>
-                        <span class="skill-tag">CSS3</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">TypeScript</span>
-                        <span class="skill-tag">C</span>
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">SQL</span>
-                        <span class="skill-tag">Java</span>
-                        <span class="skill-tag">DBMS</span>
+        <section id="skills" class="section-container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-subtitle">Technical Arsenal</span>
+                <h2 class="section-title">Skills & Capabilities</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="skills-grid-container animate-on-scroll">
+                <!-- Skill Category 1 -->
+                <div class="skill-group-card">
+                    <div class="skill-group-header">
+                        <span class="skill-group-icon">🚀</span>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="s-tag">Python</span>
+                        <span class="s-tag">JavaScript</span>
+                        <span class="s-tag">TypeScript</span>
+                        <span class="s-tag">C</span>
+                        <span class="s-tag">Java</span>
+                        <span class="s-tag">SQL</span>
+                        <span class="s-tag">HTML5</span>
+                        <span class="s-tag">CSS3</span>
+                        <span class="s-tag">DBMS</span>
                     </div>
                 </div>
-                
-                <div class="skill-category">
-                    <h3>Frontend</h3>
-                    <div class="skills-list">
-                        <span class="skill-tag">React.js</span>
-                        <span class="skill-tag">Next.js</span>
-                        <span class="skill-tag">Redux</span>
-                        <span class="skill-tag">Tailwind CSS</span>
-                        <span class="skill-tag">UI/UX Principles</span>
+
+                <!-- Skill Category 2 -->
+                <div class="skill-group-card">
+                    <div class="skill-group-header">
+                        <span class="skill-group-icon">🧠</span>
+                        <h3>AI & ML</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="s-tag">Machine Learning</span>
+                        <span class="s-tag">Computer Vision</span>
+                        <span class="s-tag">NLP</span>
+                        <span class="s-tag">TensorFlow</span>
+                        <span class="s-tag">Deep Learning</span>
                     </div>
                 </div>
-                
-                <div class="skill-category">
-                    <h3>Backend</h3>
-                    <div class="skills-list">
-                        <span class="skill-tag">Node.js</span>
-                        <span class="skill-tag">MongoDB</span>
-                        <span class="skill-tag">REST APIs</span>
-                        <span class="skill-tag">MySQL</span>
+
+                <!-- Skill Category 3 -->
+                <div class="skill-group-card">
+                    <div class="skill-group-header">
+                        <span class="skill-group-icon">💻</span>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="s-tag">React.js</span>
+                        <span class="s-tag">Next.js</span>
+                        <span class="s-tag">Redux</span>
+                        <span class="s-tag">Tailwind CSS</span>
+                        <span class="s-tag">UI/UX Principles</span>
                     </div>
                 </div>
-                
-                <div class="skill-category">
-                    <h3>Tools & Technologies</h3>
-                    <div class="skills-list">
-                        <span class="skill-tag">Responsive Web Design</span>
-                        <span class="skill-tag">JSON</span>
-                        <span class="skill-tag">DOM</span>
-                        <span class="skill-tag">Git</span>
-                        <span class="skill-tag">GitHub</span>
-                        <span class="skill-tag">VS Code</span>
-                        <span class="skill-tag">Vercel</span>
-                        <span class="skill-tag">Figma</span>
-                        <span class="skill-tag">Microsoft Excel</span>
+
+                <!-- Skill Category 4 -->
+                <div class="skill-group-card">
+                    <div class="skill-group-header">
+                        <span class="skill-group-icon">⚙️</span>
+                        <h3>Backend</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="s-tag">Node.js</span>
+                        <span class="s-tag">MongoDB</span>
+                        <span class="s-tag">REST APIs</span>
+                        <span class="s-tag">MySQL</span>
+                    </div>
+                </div>
+
+                <!-- Skill Category 5 -->
+                <div class="skill-group-card">
+                    <div class="skill-group-header">
+                        <span class="skill-group-icon">🛠️</span>
+                        <h3>Tools & Tech</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="s-tag">Git</span>
+                        <span class="s-tag">GitHub</span>
+                        <span class="s-tag">VS Code</span>
+                        <span class="s-tag">Vercel</span>
+                        <span class="s-tag">Figma</span>
+                        <span class="s-tag">Excel</span>
+                        <span class="s-tag">Responsive Design</span>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- EDUCATION SECTION -->
-        <section id="education" class="section">
-            <h2 class="section-title">Education</h2>
-            
-            <div class="education-card">
-                <div class="education-header">
-                    <div>
-                        <h3>Gandhi Institute of Technology and Management</h3>
-                        <p class="education-details">Bachelor of Technology in Computer Science (AIML)</p>
-                    </div>
-                    <span class="education-date">2023 - 2027</span>
-                </div>
-                <p class="education-location">Visakhapatnam, Andhra Pradesh</p>
+        <section id="education" class="section-container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-subtitle">Academic Background</span>
+                <h2 class="section-title">Education</h2>
+                <div class="section-divider"></div>
             </div>
-        </section>
 
-        <!-- EXPERIENCE SECTION -->
-        <section id="experience" class="section">
-            <h2 class="section-title">Experience</h2>
-            
-            <div class="experience-card">
-                <div class="experience-header">
-                    <div>
-                        <h3>Skyscanner Front-End Software Engineering Virtual Experience</h3>
-                        <p class="experience-details">Forage</p>
+            <div class="education-container animate-on-scroll">
+                <div class="education-main-card">
+                    <div class="edu-card-glow"></div>
+                    <div class="edu-header">
+                        <div class="edu-logo-wrapper">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>
+                        </div>
+                        <div class="edu-title-block">
+                            <h3>Gandhi Institute of Technology and Management (GITAM)</h3>
+                            <p class="edu-degree">Bachelor of Technology in Computer Science (AIML)</p>
+                            <span class="edu-loc">Visakhapatnam, Andhra Pradesh</span>
+                        </div>
+                        <div class="edu-badge">2023 - 2027</div>
                     </div>
-                    <span class="experience-date">July 11, 2026</span>
-                </div>
-                <ul class="experience-tasks">
-                    <li>Completed a job simulation where I built a web application using React as a front-end engineer at Skyscanner.</li>
-                    <li>Developed a page for picking a travel date using Skyscanner’s open-source Backpack React library.</li>
-                    <li>Customised my application and ran automated tests to ensure it rendered properly.</li>
-                </ul>
-            </div>
-            
-            <div class="experience-card">
-                <div class="experience-header">
-                    <div>
-                        <h3>Artificial Intelligence Intern</h3>
-                        <p class="experience-details">1stop.ai</p>
-                    </div>
-                    <span class="experience-date">July 2025 – Sep 2025</span>
-                </div>
-                <ul class="experience-tasks">
-                    <li>Successfully completed an internship program in Artificial Intelligence.</li>
-                    <li>Recognised for being dedicated and hardworking throughout the program.</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- PROJECTS SECTION -->
-        <section id="projects" class="section">
-            <h2 class="section-title">Projects</h2>
-            
-            <div class="projects-grid">
-                <div class="project-card">
-                    <h3>AI Interview Preparation Platform</h3>
-                    <div class="tech-stack">
-                        <span class="tech-tag">React.js</span>
-                        <span class="tech-tag">Firebase</span>
-                        <span class="tech-tag">Gemini API</span>
-                        <span class="tech-tag">Tailwind CSS</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" target="_blank" class="project-link">GitHub</a>
-                        <a href="#" target="_blank" class="project-link">Live</a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <h3>Travel Recommender</h3>
-                    <div class="tech-stack">
-                        <span class="tech-tag">HTML</span>
-                        <span class="tech-tag">CSS</span>
-                        <span class="tech-tag">JavaScript</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" target="_blank" class="project-link">GitHub</a>
-                        <a href="https://mv1223.github.io/travel-recommender/" target="_blank" class="project-link">Live</a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <h3>Job Portal</h3>
-                    <div class="tech-stack">
-                        <span class="tech-tag">React.js</span>
-                        <span class="tech-tag">JavaScript</span>
-                        <span class="tech-tag">Tailwind CSS</span>
-                        <span class="tech-tag">Firebase</span>
-                        <span class="tech-tag">REST APIs</span>
-                        <span class="tech-tag">Git</span>
-                        <span class="tech-tag">Vercel</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" target="_blank" class="project-link">GitHub</a>
-                        <a href="#" target="_blank" class="project-link">Live</a>
-                    </div>
+                    <p class="edu-details">Specializing in Artificial Intelligence and Machine Learning. Gaining practical foundations in Algorithm Design, Neural Networks, Computer Vision, and modern software engineering practices.</p>
                 </div>
             </div>
         </section>
 
         <!-- CERTIFICATIONS SECTION -->
-        <section id="certifications" class="section">
-            <h2 class="section-title">Certifications & Achievements</h2>
-            
-            <ul class="cert-list">
-                <li><strong>Python for Data Science, AI & Development</strong> – IBM (Coursera) (Oct 2024)</li>
-                <li><strong>Networking Basics</strong> – Cisco Networking Academy (Mar 2025)</li>
-                <li><strong>Cyber Job Simulation (Cybersecurity)</strong> – Deloitte (Forage) (Jul 2025)</li>
-                <li><strong>Adobe India Hackathon (Round 1 – Online MCQ & Coding)</strong> – Adobe (2025)</li>
-                <li><strong>Young Turks 2025 – Round 1 Qualifier</strong> (Certificate ID: 68d9ab9c782243438972a974) – Scored 97.71% in Round 1 held on 29th September 2025</li>
-                <li><strong>Data Analytics Job Simulation (Data Analytics)</strong> – Deloitte (Forage) (March 2026)</li>
-                <li><strong>AI for Data Analytics & BI</strong> – Infosys (April 2026)</li>
-                <li>Solved 100+ coding problems in LeetCode</li>
-                <li>Earned certifications in Python, JavaScript, React.js, Git, and Web Development</li>
-            </ul>
+        <section id="certifications" class="section-container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-subtitle">Achievements & Credentials</span>
+                <h2 class="section-title">Certifications</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="certifications-grid animate-on-scroll">
+                <!-- Cert 1 -->
+                <div class="cert-item-card">
+                    <span class="cert-icon-badge">🏆</span>
+                    <div class="cert-info">
+                        <h4>AI for Data Analytics & BI</h4>
+                        <p class="cert-issuer">Infosys · April 2026</p>
+                    </div>
+                </div>
+
+                <!-- Cert 2 -->
+                <div class="cert-item-card">
+                    <span class="cert-icon-badge">🏆</span>
+                    <div class="cert-info">
+                        <h4>Data Analytics Job Simulation</h4>
+                        <p class="cert-issuer">Deloitte (Forage) · March 2026</p>
+                    </div>
+                </div>
+
+                <!-- Cert 3 -->
+                <div class="cert-item-card">
+                    <span class="cert-icon-badge">🏆</span>
+                    <div class="cert-info">
+                        <h4>Cyber Job Simulation (Cybersecurity)</h4>
+                        <p class="cert-issuer">Deloitte (Forage) · July 2025</p>
+                    </div>
+                </div>
+
+                <!-- Cert 4 -->
+                <div class="cert-item-card">
+                    <span class="cert-icon-badge">🏆</span>
+                    <div class="cert-info">
+                        <h4>Python for Data Science, AI & Development</h4>
+                        <p class="cert-issuer">IBM (Coursera) · Oct 2024</p>
+                    </div>
+                </div>
+
+                <!-- Cert 5 -->
+                <div class="cert-item-card">
+                    <span class="cert-icon-badge">🏆</span>
+                    <div class="cert-info">
+                        <h4>Networking Basics</h4>
+                        <p class="cert-issuer">Cisco Networking Academy · March 2025</p>
+                    </div>
+                </div>
+
+                <!-- Cert 6 -->
+                <div class="cert-item-card">
+                    <span class="cert-icon-badge">🏆</span>
+                    <div class="cert-info">
+                        <h4>Young Turks 2025 Qualifier</h4>
+                        <p class="cert-issuer">Scored 97.71% in Round 1 · Sept 2025</p>
+                    </div>
+                </div>
+
+                <!-- Cert 7 -->
+                <div class="cert-item-card">
+                    <span class="cert-icon-badge">⚡</span>
+                    <div class="cert-info">
+                        <h4>Adobe India Hackathon Participant</h4>
+                        <p class="cert-issuer">Adobe · 2025</p>
+                    </div>
+                </div>
+
+                <!-- Cert 8 -->
+                <div class="cert-item-card">
+                    <span class="cert-icon-badge">💻</span>
+                    <div class="cert-info">
+                        <h4>LeetCode active developer</h4>
+                        <p class="cert-issuer">Solved 100+ coding problems</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section-container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-subtitle">Get in touch</span>
+                <h2 class="section-title">Contact Me</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="contact-wrapper animate-on-scroll">
+                <div class="contact-card">
+                    <div class="contact-card-glow"></div>
+                    <h3>Let's build something intelligent together!</h3>
+                    <p>I am always open to discussing new opportunities, full stack web projects, AI/ML research collaborations, or internship openings.</p>
+                    
+                    <div class="contact-methods">
+                        <a href="mailto:mohanvamsi885@gmail.com" class="c-method-item">
+                            <div class="c-method-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <div class="c-method-text">
+                                <span>Email Me</span>
+                                <strong>mohanvamsi885@gmail.com</strong>
+                            </div>
+                        </a>
+
+                        <a href="tel:+919985865152" class="c-method-item">
+                            <div class="c-method-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            </div>
+                            <div class="c-method-text">
+                                <span>Call Me</span>
+                                <strong>+91 9985865152</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
 
+    <!-- FOOTER -->
+    <footer class="footer-container">
+        <div class="footer-content">
+            <p>&copy; 2026 Mohanvamsi Yedla. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/mv1223" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/in/mohanvamsi-yedla" target="_blank">LinkedIn</a>
+                <a href="https://leetcode.com/mv1223" target="_blank">LeetCode</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script File -->
     <script src="script.js"></script>
 </body>
 </html>
